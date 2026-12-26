@@ -1,1 +1,1 @@
-\url{aSafarpoor.github.io}
+Personal academic website: https://aSafarpoor.github.io
